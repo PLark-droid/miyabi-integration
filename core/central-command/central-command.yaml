@@ -1,0 +1,123 @@
+# miyabi統合技術環境 - Central Command System
+# ハヤシシュンスケ思想に基づく「箱の中のAgent」実装
+
+name: "miyabi Central Command System"
+version: "1.0.0"
+philosophy: "箱の中のAgent - 現実主義に基づく最適化"
+
+# 核心設定
+core:
+  max_parallel_agents: 25
+  timeout_seconds: 300
+  retry_attempts: 3
+  success_threshold: 0.85  # 85%成功率目標
+  quality_score_min: 90    # 90点品質スコア
+
+# 瞬く景色の法則 実装
+flickering_scenery:
+  law_formula: "A(Input, World₀) = lim_{n→∞} [∫₀ⁿ (Θ ◦ C ◦ I)(t) dt] = World_∞"
+  components:
+    intent_resolution: "曖昧な入力 → 明確な目標"
+    command_stack: "目標 → 実行可能なタスク"
+    world_transformation: "タスク → 世界状態変化"
+
+# 3層ソサイアティー構成
+societies:
+  dev:
+    name: "開発ソサイアティー"
+    agents: 9
+    primary_focus: "コーディング・技術実装"
+    agents_list:
+      - coordinator
+      - codegen
+      - review
+      - deploy
+      - pr-issue
+      - aws
+      - batch
+      - refresher
+      - guardian
+      
+  business:
+    name: "ビジネスソサイアティー"
+    agents: 10
+    primary_focus: "営業・マーケティング・顧客対応"
+    agents_list:
+      - marketing
+      - sales
+      - crm
+      - analytics
+      - content
+      - funnel
+      - persona
+      - sns
+      - youtube
+      - guardian
+      
+  support:
+    name: "支援ソサイアティー"
+    agents: 9
+    primary_focus: "学習・適応・品質保証"
+    agents_list:
+      - cognitive
+      - learning
+      - adaptation
+      - monitoring
+      - success
+      - communication
+      - progress
+      - skill
+      - stress
+
+# Quality Gate System
+quality_gates:
+  pre_execution:
+    - task_clarity_check: "タスクの明確性確認"
+    - resource_availability: "リソース可用性チェック"
+    - conflict_detection: "競合検出"
+    
+  during_execution:
+    - progress_monitoring: "進捗監視"
+    - quality_metrics: "品質メトリクス"
+    - error_detection: "エラー検知"
+    
+  post_execution:
+    - success_validation: "成功判定"
+    - quality_assessment: "品質評価"
+    - learning_extraction: "学習抽出"
+
+# Context Engineering MCP 統合
+context_engineering:
+  enabled: true
+  max_context_tokens: 100000
+  context_windows: 
+    - short: 4000    # 短期コンテキスト
+    - medium: 20000  # 中期コンテキスト  
+    - long: 100000   # 長期コンテキスト
+  
+# GitHub統合強化
+github_integration:
+  auto_pr_review: true
+  issue_auto_assignment: true
+  commit_quality_check: true
+  deployment_pipeline: "github-actions"
+
+# 監視・ログ設定
+monitoring:
+  log_level: "INFO"
+  metrics_collection: true
+  performance_tracking: true
+  health_checks_interval: 30  # 秒
+  
+# エラーハンドリング
+error_handling:
+  graceful_degradation: true
+  auto_recovery: true
+  fallback_strategies: ["retry", "alternative_agent", "human_escalation"]
+
+# macOS最適化
+macos_optimization:
+  use_native_notifications: true
+  homebrew_integration: true
+  iterm2_integration: true
+  finder_integration: true
